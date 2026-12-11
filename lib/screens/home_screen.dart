@@ -1068,7 +1068,7 @@ class _DiscoverXHomeScreenState extends State<DiscoverXHomeScreen> {
               color: selected ? green : Colors.black45,
               size: 22,
             ),
-            const SizedBox(height: 4),
+            const SizedBox(height: 4)
             Text(
               label,
               style: TextStyle(
